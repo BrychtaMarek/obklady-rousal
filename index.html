@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Obklady Roušal | Obklady, dlažby a rekonstrukce koupelen v Praze</title>
+<meta name="description" content="Adam Roušal, obkladač z Prahy. Obklady, dlažby a rekonstrukce koupelen na klíč. Vyskládejte si vlastní obklad přímo na webu, spočítejte materiál a pošlete nezávaznou poptávku.">
+<link rel="canonical" href="https://www.obkladyrousal.cz/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:title" content="Obklady Roušal. Dokonale položeno.">
+<meta property="og:description" content="Vyskládejte si vlastní obklad přímo v obrázku a pošlete ho obkladači.">
+<meta property="og:url" content="https://www.obkladyrousal.cz/">
+<meta property="og:image" content="https://www.obkladyrousal.cz/assets/img/og.jpg">
+<meta name="theme-color" content="#372e2c">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/montserrat-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Obklady Roušal","slogan":"Dokonale položeno","url":"https://www.obkladyrousal.cz/","image":"https://www.obkladyrousal.cz/assets/img/og.jpg","email":"info@obkladyrousal.cz","founder":{"@type":"Person","name":"Adam Roušal"},"address":{"@type":"PostalAddress","streetAddress":"Veletržní 505/33","postalCode":"170 00","addressLocality":"Praha","addressCountry":"CZ"},"areaServed":"Praha a okolí"}
+</script>
+</head>
+<body>
+<a class="skip" href="#obsah">Přeskočit na obsah</a>
+
+<header class="top">
+  <a class="logo" href="#nahled" aria-label="Obklady Roušal, na začátek"><img src="assets/img/logo-svetle.svg" alt="Obklady Roušal" width="275" height="42"></a>
+  <nav aria-label="Hlavní">
+    <a href="#sluzby">Co dělám</a>
+    <a href="#material">Kolik materiálu</a>
+    <a href="#pod-obkladem">Pod obkladem</a>
+    <a href="#postup">Postup</a>
+  </nav>
+  <a class="tel" data-phone hidden></a>
+  <a class="btn btn-y" href="#poptavka">Nezávazná poptávka</a>
+</header>
+
+<main id="obsah">
+
+<section class="hero" id="nahled" aria-label="Náhled obkladu">
+  <div class="stage">
+    <div class="view">
+    <img class="poster" src="assets/img/hero.webp" alt="Vizualizace koupelny s volně stojící vanou, obloženou stěnou a dlažbou" width="1920" height="1080" fetchpriority="high">
+    <canvas id="studio" role="img" aria-label="Vizualizace místnosti s vybraným obkladem a dlažbou"></canvas>
+      <noscript><img class="poster" src="assets/img/hero-hotovo.webp" alt=""></noscript>
+    <div class="seg room" role="group" aria-label="Místnost">
+      <button type="button" data-room="bath" aria-pressed="true">Koupelna</button>
+      <button type="button" data-room="kitchen" aria-pressed="false">Kuchyň</button>
+    </div>
+    </div>
+    <div class="hero-text">
+      <h1>Dokonale položeno.</h1>
+      <p>Obklady, dlažby a rekonstrukce koupelen na&nbsp;klíč v&nbsp;Praze a&nbsp;okolí. Vyskládejte si tu svou a&nbsp;pošlete mi&nbsp;ji.</p>
+      <div class="hero-cta">
+        <a class="btn btn-y" href="#poptavka">Poptat tuhle skladbu</a>
+        <button class="link" type="button" id="share">Zkopírovat odkaz na návrh</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel" id="panel">
+    <fieldset class="f-surface"><legend>Co skládáte</legend>
+      <div class="seg seg-l" role="group">
+        <button type="button" data-surface="wall" aria-pressed="true">Stěna</button>
+        <button type="button" data-surface="floor" aria-pressed="false">Podlaha</button>
+      </div>
+    </fieldset>
+    <fieldset class="f-format"><legend>Formát <output id="o-f"></output></legend><div class="opts" id="formats"></div></fieldset>
+    <fieldset class="f-pattern"><legend>Skladba <output id="o-p"></output></legend><div class="opts" id="patterns"></div></fieldset>
+    <fieldset class="f-color"><legend>Dekor <output id="o-c"></output></legend><div class="opts" id="colors"></div></fieldset>
+    <fieldset class="f-grout"><legend>Spára <output id="o-g"></output></legend><div class="opts" id="grouts"></div></fieldset>
+  </div>
+</section>
+
+<section class="services" id="sluzby">
+  <div class="wrap"><h2>Od jedné stěny po celou koupelnu</h2></div>
+  <div class="checker">
+    <figure class="t-img"><img src="assets/img/sluzba-koupelna.webp" alt="Vizualizace: petrolejový obklad kladený na stromeček za vanou" loading="lazy" width="960" height="960"></figure>
+    <div class="t-txt brown">
+      <h3>Rekonstrukce koupelen na klíč</h3>
+      <p>Od vybourání starého obkladu po poslední spáru. Domlouváte se s&nbsp;jedním člověkem.</p>
+      <button class="link" type="button" data-preset="bath">Ukázat v náhledu</button>
+    </div>
+    <figure class="t-img"><img src="assets/img/sluzba-kuchyn.webp" alt="Vizualizace: šalvějový obklad za kuchyňskou linkou" loading="lazy" width="960" height="960"></figure>
+    <div class="t-txt yellow">
+      <h3>Kuchyně</h3>
+      <p>Obklad za linkou, kde je vidět každý řez kolem zásuvky a&nbsp;každý roh.</p>
+      <button class="link" type="button" data-preset="kitchen">Ukázat v náhledu</button>
+    </div>
+    <div class="t-txt white">
+      <h3>Obklady stěn</h3>
+      <p>Drobné formáty, klasika 30&nbsp;×&nbsp;60 i&nbsp;velké desky s&nbsp;minimem spár.</p>
+      <button class="link" type="button" data-preset="wall">Ukázat v náhledu</button>
+    </div>
+    <figure class="t-img"><img src="assets/img/sluzba-stena.webp" alt="Vizualizace: velkoformátový mramorový obklad" loading="lazy" width="960" height="960"></figure>
+    <div class="t-txt brown">
+      <h3>Dlažby a podlahy</h3>
+      <p>Koupelna, chodba, kuchyň i&nbsp;obývací pokoj. Podklad nejdřív srovnám, pak teprve lepím.</p>
+      <button class="link" type="button" data-preset="floor">Ukázat v náhledu</button>
+    </div>
+    <figure class="t-img"><img src="assets/img/sluzba-podlaha.webp" alt="Vizualizace: dlažba kladená na stromeček" loading="lazy" width="960" height="960"></figure>
+  </div>
+</section>
+
+<section class="calc" id="material">
+  <div class="wrap calc-grid">
+    <div class="calc-in">
+      <h2>Kolik materiálu to bude</h2>
+      <p>Zadejte rozměry místnosti. Počítám s&nbsp;formátem a&nbsp;skladbou, které máte vybrané v&nbsp;náhledu.</p>
+      <div class="range"><label for="r-a">Délka</label><output id="ro-a" for="r-a"></output><input type="range" id="r-a" min="1" max="6" step="0.1" value="2.4"></div>
+      <div class="range"><label for="r-b">Šířka</label><output id="ro-b" for="r-b"></output><input type="range" id="r-b" min="0.9" max="5" step="0.1" value="1.8"></div>
+      <div class="range"><label for="r-h">Výška obkladu</label><output id="ro-h" for="r-h"></output><input type="range" id="r-h" min="0" max="3" step="0.1" value="2.1"></div>
+      <label class="check"><input type="checkbox" id="r-d" checked> <span>Odečíst dveře 80 × 197 cm</span></label>
+    </div>
+    <div class="calc-plan">
+      <canvas id="plan" role="img" aria-label="Půdorys podlahy s rozmístěním dlaždic"></canvas>
+      <p id="plan-cap"></p>
+    </div>
+    <div class="calc-out" aria-live="polite">
+      <table>
+        <thead><tr><td></td><th scope="col">Stěny</th><th scope="col">Podlaha</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Plocha</th><td id="c-wa"></td><td id="c-fa"></td></tr>
+          <tr><th scope="row">Rezerva na prořez</th><td id="c-wr"></td><td id="c-fr"></td></tr>
+          <tr class="big"><th scope="row">Objednat</th><td id="c-wo"></td><td id="c-fo"></td></tr>
+          <tr class="big"><th scope="row">Dlaždic</th><td id="c-wn"></td><td id="c-fn"></td></tr>
+          <tr><th scope="row">Spárovací hmota</th><td id="c-wg"></td><td id="c-fg"></td></tr>
+        </tbody>
+      </table>
+      <p class="note">Orientační výpočet pro spáru 3&nbsp;mm a&nbsp;dlaždici silnou 9&nbsp;mm, bez oken a&nbsp;výklenků. Přesné množství určím po zaměření.</p>
+      <a class="btn btn-b" href="#poptavka">Poptat s těmito rozměry</a>
+    </div>
+  </div>
+</section>
+
+<section class="layers" id="pod-obkladem">
+  <div class="wrap layers-grid">
+    <div class="layers-text">
+      <h2>Co rozhoduje, uvidíte jen během stavby</h2>
+      <p>Spáry vidí každý. O&nbsp;tom, jestli bude obklad držet a&nbsp;jestli z&nbsp;koupelny nepoteče k&nbsp;sousedům, rozhodují vrstvy pod nimi.</p>
+      <ol class="layer-list" reversed>
+        <li data-l="5"><button type="button">Spára</button><p>Uzavře plochu. V&nbsp;koutech a&nbsp;u&nbsp;vany místo ní patří pružný silikon, protože konstrukce pracuje.</p></li>
+        <li data-l="4"><button type="button">Dlaždice</button><p>Rozvržení se plánuje předem, aby u&nbsp;kraje nezůstal úzký proužek.</p></li>
+        <li data-l="3"><button type="button">Lepidlo</button><p>Hřebenem do rovných pruhů, aby pod dlaždicí nezůstala vzduchová kapsa.</p></li>
+        <li data-l="2"><button type="button">Hydroizolace</button><p>Nátěr ve dvou vrstvách a&nbsp;pásky v&nbsp;koutech. Tahle vrstva drží vodu, obklad ani spára ne.</p></li>
+        <li data-l="1"><button type="button">Penetrace</button><p>Sjednotí savost podkladu, aby lepidlo nevyschlo dřív, než chytne.</p></li>
+        <li data-l="0"><button type="button">Podklad</button><p>Rovný, suchý a&nbsp;pevný. Co se nesrovná tady, je vidět až nahoře.</p></li>
+      </ol>
+    </div>
+    <div class="stack" id="stack" aria-hidden="true">
+      <img src="assets/img/vrstva-0.webp" alt="" loading="lazy"><img src="assets/img/vrstva-1.webp" alt="" loading="lazy"><img src="assets/img/vrstva-2.webp" alt="" loading="lazy"><img src="assets/img/vrstva-3.webp" alt="" loading="lazy"><img src="assets/img/vrstva-4.webp" alt="" loading="lazy"><img src="assets/img/vrstva-5.webp" alt="" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="process" id="postup">
+  <h2>Jak to probíhá</h2>
+  <figure class="process-photo"><img src="assets/img/vodovaha.webp" alt="Obkladač kontroluje vodováhou rovinu pokládané dlažby" loading="lazy" width="2000" height="1333"></figure>
+    <ol class="steps">
+      <li><h3>Pošlete poptávku</h3><p>Stačí pár vět a&nbsp;návrh z&nbsp;náhledu. Fotky místnosti pomůžou.</p></li>
+      <li><h3>Přijedu se podívat</h3><p>Zaměřím prostor, prohlédnu podklad a&nbsp;probereme, co jde a&nbsp;co ne.</p></li>
+      <li><h3>Dostanete rozpočet</h3><p>Rozepsaný na práci a&nbsp;materiál, s&nbsp;termínem.</p></li>
+      <li><h3>Položím</h3><p>Od přípravy podkladu po spáry. Hotovou práci si spolu projdeme.</p></li>
+    </ol>
+</section>
+
+<section class="faq" id="otazky">
+  <div class="wrap faq-grid">
+    <h2>Než se rozhodnete</h2>
+    <div>
+      <details><summary>Dá se lepit na starý obklad?</summary><p>Někdy ano, když starý obklad pevně drží, je rovný a&nbsp;místnost unese pár centimetrů navíc. V&nbsp;koupelně tím ale přijdete o&nbsp;možnost udělat pořádnou hydroizolaci. Poznám to na místě poklepem.</p></details>
+      <details><summary>Hodí se velký formát do malé koupelny?</summary><p>Ano, méně spár malý prostor zklidní. Počítejte ale s&nbsp;větším prořezem a&nbsp;přísnějšími nároky na rovinu podkladu.</p></details>
+      <details><summary>Kolik obkladu koupit navíc?</summary><p>Běžně kolem 10&nbsp;%, u&nbsp;stromečku kolem 15&nbsp;%. Pár kusů si schovejte na pozdější opravu, stejná šarže už za rok nemusí být k&nbsp;dostání.</p></details>
+      <details><summary>Jakou barvu spáry zvolit?</summary><p>Spára v&nbsp;tónu dlaždice plochu sjednotí, kontrastní vykreslí skladbu. Na podlahu je praktičtější tmavší. Obě varianty si vyzkoušejte <a href="#nahled">v&nbsp;náhledu</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="ask" id="poptavka">
+  <div class="wrap ask-grid">
+    <div class="ask-side">
+      <h2>Napište mi, co chcete položit</h2>
+      <p>Poptávka je nezávazná. Váš návrh z&nbsp;náhledu k&nbsp;ní přiložím, ať oba mluvíme o&nbsp;tom samém.</p>
+      <div class="design">
+        <img id="d-img" alt="Náhled vašeho návrhu" hidden>
+        <dl>
+          <div><dt>Stěna</dt><dd id="d-wall"></dd></div>
+          <div><dt>Podlaha</dt><dd id="d-floor"></dd></div>
+          <div><dt>Místnost</dt><dd id="d-size"></dd></div>
+        </dl>
+        <a class="link" href="#nahled">Upravit návrh</a>
+      </div>
+    </div>
+    <form id="form" novalidate>
+      <fieldset class="kinds"><legend>Co potřebujete</legend>
+        <label><input type="radio" name="typ" value="Rekonstrukce koupelny na klíč" checked><span>Koupelna na klíč</span></label>
+        <label><input type="radio" name="typ" value="Obklad stěn"><span>Obklad stěn</span></label>
+        <label><input type="radio" name="typ" value="Dlažba, podlaha"><span>Dlažba</span></label>
+        <label><input type="radio" name="typ" value="Kuchyň"><span>Kuchyň</span></label>
+        <label><input type="radio" name="typ" value="Něco jiného"><span>Něco jiného</span></label>
+      </fieldset>
+      <div class="row">
+        <div class="fld"><label for="i-name">Jméno</label><input id="i-name" name="jmeno" autocomplete="name" required aria-describedby="e-name"><p class="err" id="e-name" hidden>Doplňte jméno.</p></div>
+        <div class="fld"><label for="i-contact">Telefon nebo e-mail</label><input id="i-contact" name="kontakt" required aria-describedby="e-contact"><p class="err" id="e-contact" hidden>Doplňte telefon nebo e-mail, na který se můžu ozvat.</p></div>
+      </div>
+      <div class="fld"><label for="i-place">Kde to je</label><input id="i-place" name="misto" placeholder="Městská část nebo obec"></div>
+      <div class="fld"><label for="i-msg">Popis</label><textarea id="i-msg" name="zprava" rows="4" placeholder="V jakém stavu je místnost teď a kdy byste chtěli začít?"></textarea></div>
+      <label class="check"><input type="checkbox" id="i-design" checked> <span>Přiložit můj návrh a rozměry</span></label>
+      <div class="send"><button class="btn btn-b" type="submit" id="send">Připravit e-mail s poptávkou</button><button class="link" type="button" id="copy">Zkopírovat text poptávky</button></div>
+      <p class="status" id="status" role="status"></p>
+      <p class="note">Údaje použiju jen k&nbsp;vyřízení vaší poptávky.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <img src="assets/img/logo-svetle.svg" alt="Obklady Roušal" width="275" height="42" loading="lazy">
+    <address>
+      <p><strong>Adam Roušal</strong><br>Veletržní 505/33<br>170&nbsp;00 Praha</p>
+      <p><a href="mailto:info@obkladyrousal.cz">info@obkladyrousal.cz</a><br><a data-phone hidden></a></p>
+      <p>IČO 04803761</p>
+    </address>
+  </div>
+</footer>
+
+<noscript><style>.panel,.room,#share,.calc,.t-txt .link{display:none!important}.hero .poster{opacity:1}</style></noscript>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/studio.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
